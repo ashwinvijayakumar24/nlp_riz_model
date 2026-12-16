@@ -355,8 +355,7 @@ def main():
     print("="*60)
     print("\nNext steps:")
     print("  1. Review: final_riz_test_results_hybrid.csv")
-    print("  2. Compare: python compare_methods.py")
-    print("  3. Visualize: Open nlp_riz_score_hybrid.ipynb")
+    print("  2. Analyze: python analyze_results.py")
 
 if __name__ == "__main__":
     main()
